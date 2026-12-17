@@ -1,5 +1,5 @@
-%define major 10
-%define format_major 9
+%define major 11
+%define format_major 10
 %define libname %mklibname f2fs %{major}
 %define libformat %mklibname f2fs_format %{format_major}
 %define devname %mklibname f2fs -d
@@ -7,12 +7,12 @@
 
 Summary:	Tools for Flash-Friendly File System (F2FS)
 Name:		f2fs-tools
-Version:	1.16.0
-Release:	2
+Version:	1.17.0
+Release:	1
 License:	GPLv2+
 Group:		System/Kernel and hardware
 URL:		https://sourceforge.net/projects/f2fs-tools/
-Source0:	http://git.kernel.org/cgit/linux/kernel/git/jaegeuk/f2fs-tools.git/snapshot/%{name}-%{version}.tar.gz
+Source0:	http://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs-tools.git/snapshot/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
