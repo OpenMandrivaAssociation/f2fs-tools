@@ -111,6 +111,7 @@ rm -f %{buildroot}/%{_libdir}/*.la
 %{_sbindir}/sload.f2fs
 %{_sbindir}/f2fs_io
 %{_sbindir}/f2fslabel
+%{_sbindir}/inject.f2fs
 %doc %{_mandir}/man8/*.8.*
 
 %files -n %{libname}
